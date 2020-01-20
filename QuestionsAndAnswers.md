@@ -1,6 +1,6 @@
 Lipidbook FAQ.
 
-If you have a question please raise it in the [issue tracker](https://github.com/Becksteinlab/lipidbook/issues) or ask on twitter and we will add it here.
+If you have a question please raise it in the [issue tracker](https://github.com/Becksteinlab/lipidbook/issues) or [ask on twitter](#how-can-i-know-when-something-happens-to-lipidbook) and we will add it here.
 
 # Is Lipidbook back?
 
