@@ -23,5 +23,5 @@ Since 2009, Lipidbook had been run from a small MacMini under someone's desk in 
 
 # Is the new Lipidbook the same as the old one?
 The site and the data are the same as before. Two functional differences are:
-* The [[WebCite]] functionality does make a WebCite archive anymore when only a link to a file is provided. Only the link is stored (which will likely be outdated in a year or two). This change is due to the fact that WebCite does not accept archival requests anymore. Old WebCite archives remain functional.
+* The [[WebCite]] functionality does *not* make a WebCite archive anymore when only a link to a file is provided. Only the link is stored (which will likely be outdated in a year or two). This change is due to the fact that WebCite does not accept archival requests anymore. Old WebCite archives remain functional.
 * We relaxed the requirement that a primary citation is required before a newly created package can be downloaded. This very stringent behavior was confusing and created an additional barrier to sharing. 
